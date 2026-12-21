@@ -141,6 +141,36 @@ section{padding:var(--sec) 0}
 .ex li:last-child{border-bottom:1px solid var(--line)}
 .ex li i{font-style:normal;font-size:13px;color:var(--t3);margin-left:6px}
 .ex li b{color:var(--t1);font-weight:700;white-space:nowrap}
+/* 다음 단계 */
+.for{display:inline-block;font-size:15px;font-weight:600;color:var(--t1);background:var(--bg3);border-radius:999px;padding:9px 16px;margin-bottom:22px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.flow li{background:#fff;border-radius:var(--r);padding:26px 24px 28px}
+.flow b{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;font-weight:700}
+.flow h3{margin-top:22px;font-size:20px;font-weight:700;color:var(--t1);letter-spacing:-.01em}
+.flow p{margin-top:8px;font-size:15px;line-height:1.55}
+.meet{display:grid;grid-template-columns:1.1fr 1fr;gap:12px;margin-top:12px}
+.meet .cta{background:var(--ink);color:#fff;border-radius:var(--r);padding:clamp(30px,3.4vw,44px);display:flex;flex-direction:column;align-items:flex-start}
+.meet .cta h3{font-size:clamp(26px,2.8vw,34px);font-weight:700;line-height:1.3;letter-spacing:-.02em;color:#fff}
+.meet .cta p{margin-top:12px;font-size:16px;color:rgba(255,255,255,.72);line-height:1.6}
+.meet .cta .btn{margin-top:28px;width:100%;font-size:17px;padding:20px 24px}
+.meet .cta .hint{margin-top:12px;font-size:13px;color:rgba(255,255,255,.5)}
+.meet .prep{background:#fff;border-radius:var(--r);padding:clamp(30px,3.4vw,44px)}
+.meet .prep ul{margin-top:6px}
+.meet .prep li{padding:13px 0 13px 22px;border-top:1px solid var(--line);font-size:16px;color:var(--t1);position:relative}
+.meet .prep li:before{content:"";position:absolute;left:2px;top:22px;width:8px;height:8px;border-radius:50%;background:var(--t3)}
+.meet .prep li:last-child{border-bottom:1px solid var(--line)}
+.meet .prep p{margin-top:16px;font-size:14px;color:var(--t3);line-height:1.55}
+.first{margin-top:48px;border-top:1px solid var(--line);padding-top:28px}
+.first summary{cursor:pointer;font-size:17px;font-weight:600;color:var(--t1);list-style:none;display:flex;align-items:center;gap:10px}
+.first summary::-webkit-details-marker{display:none}
+.first summary:after{content:"+";font-size:22px;font-weight:400;color:var(--t3);margin-left:auto}
+.first[open] summary:after{content:"–"}
+.first .ask{margin-top:28px}
+@media (max-width:860px){
+  .flow{grid-template-columns:1fr 1fr}
+  .meet{grid-template-columns:1fr}
+  .first summary{font-size:16px}
+}
 /* 조건 */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .cards li{background:var(--bg2);border-radius:var(--r);padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;min-height:250px}
@@ -303,17 +333,18 @@ footer img{width:56px;opacity:.45}
       <li><a href="#pay">정산</a></li>
       <li><a href="#tools">스토어·포털</a></li>
       <li><a href="#space">쇼룸·컨설팅</a></li>
-      <li><a class="btn sm" href="#contact">입점 문의</a></li>
+      <li><a class="btn sm" href="#contact">미팅 잡기</a></li>
     </ul>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
+    <p class="for" id="for" hidden></p>
     <h1 class="h1">하이엔드 가구를 고르던 고객이<br>당신의 브랜드를 만납니다</h1>
     <p>보블릭은 Herman Miller, Cassina, USM, Knoll 같은 하이엔드 수입 가구를 유통해 온 리빙 레이블입니다. 보블릭 스토어에 브랜드 페이지를 열어 드리고, 브랜드가 가진 상세 페이지를 토대로 보블릭이 더 다듬습니다. 상품 등록과 진열, 콘텐츠, 광고, 구매 상담도 보블릭이 맡습니다. 한남동 쇼룸과 가구 컨설팅에서도 브랜드를 함께 제안합니다.</p>
     <div class="go">
-      <a class="btn" href="#contact">입점 문의하기</a>
+      <a class="btn" href="#contact">미팅 일정 잡기</a>
       <a class="btn soft" href="#pay">정산 방식 보기</a>
     </div>
     <figure><img src="img/h-e1027.jpg" alt="아일린 그레이의 집 E-1027 거실. 흰 비벤덤 의자와 둥근 러그, 긴 의자가 놓여 있다"></figure>
@@ -549,22 +580,54 @@ footer img{width:56px;opacity:.45}
 </section>
 
 <section id="contact" class="gray">
-  <div class="wrap ask">
+  <div class="wrap">
     <div class="head">
-      <span class="eyebrow">입점 문의</span>
-      <h2 class="h2">브랜드를<br>알려 주세요</h2>
-      <p class="sub">브랜드 이름과 홈페이지나 인스타그램 주소면 충분합니다. 적어 주신 내용으로 메일이 열립니다.</p>
-      <p class="direct">직접 보내실 때는<a href="mailto:b2b@vorblick.co.kr">b2b@vorblick.co.kr</a></p>
+      <span class="eyebrow">다음 단계</span>
+      <h2 class="h2">다음은 이렇게<br>진행됩니다</h2>
+      <p class="sub">DM이나 메일로 브랜드를 소개해 주셨다면, 이제 미팅 일정만 잡으면 됩니다.</p>
     </div>
-    <form id="ask" onsubmit="return false">
-      <div><label for="f-brand">브랜드 이름</label><input id="f-brand" type="text" autocomplete="organization" placeholder="예: 스튜디오 ○○"></div>
-      <div><label for="f-site">홈페이지 주소</label><input id="f-site" type="text" inputmode="url" autocomplete="url" placeholder="https://"></div>
-      <div><label for="f-ig">인스타그램 주소</label><input id="f-ig" type="text" inputmode="url" placeholder="@ 또는 https://instagram.com/"></div>
-      <div><label for="f-name">담당자 이름 <i>선택</i></label><input id="f-name" type="text" autocomplete="name"></div>
-      <div><label for="f-memo">하고 싶은 말 <i>선택</i></label><textarea id="f-memo" placeholder="대표 상품, 궁금한 점"></textarea></div>
-      <a class="btn" id="f-send" href="mailto:b2b@vorblick.co.kr">메일 열기</a>
-      <p class="hint">누르면 쓰시는 메일 앱에 내용이 채워집니다. 여기에는 저장되지 않습니다.</p>
-    </form>
+    <ol class="flow">
+      <li><b>1</b><h3>소개 확인</h3><p>DM이나 메일로 소개해 주셨다면 이 단계는 끝났습니다.</p></li>
+      <li><b>2</b><h3>미팅 30분</h3><p>한남동 쇼룸 또는 화상 가운데 편한 쪽으로 만납니다.</p></li>
+      <li><b>3</b><h3>조건 정하기</h3><p>공급가와 판매가 규정을 함께 정합니다.</p></li>
+      <li><b>4</b><h3>등록과 공개</h3><p>자료를 받으면 등록과 진열은 보블릭이 합니다. 보통 2~3주 안에 공개합니다.</p></li>
+    </ol>
+    <div class="meet">
+      <div class="cta">
+        <h3>미팅 일정을<br>잡아 주세요</h3>
+        <p>편한 시간 두세 개와 미팅 방식을 적어 보내 주시면, 확인하고 바로 답드립니다.</p>
+        <a class="btn white" id="m-send" href="mailto:b2b@vorblick.co.kr">미팅 일정 잡기</a>
+        <span class="hint">누르면 쓰시는 메일 앱에 양식이 채워집니다.</span>
+      </div>
+      <div class="prep">
+        <span class="exk">미팅 전에 알려 주시면 좋은 것</span>
+        <ul>
+          <li>대표 상품 3~5개와 정가</li>
+          <li>온라인 최대 할인율 등 가격 규정</li>
+          <li>희망 공급가 (일괄 또는 상품별)</li>
+          <li>발송 방식과 출고까지 걸리는 날</li>
+        </ul>
+        <p>미리 알려 주시면 미팅 30분을 조건 이야기에 바로 쓸 수 있습니다.</p>
+      </div>
+    </div>
+    <details class="first">
+      <summary>처음 연락하시나요? 브랜드를 알려 주세요</summary>
+      <div class="ask">
+        <div class="head">
+          <p class="sub">브랜드 이름과 홈페이지나 인스타그램 주소면 충분합니다. 적어 주신 내용으로 메일이 열립니다.</p>
+          <p class="direct">직접 보내실 때는<a href="mailto:b2b@vorblick.co.kr">b2b@vorblick.co.kr</a></p>
+        </div>
+        <form id="ask" onsubmit="return false">
+          <div><label for="f-brand">브랜드 이름</label><input id="f-brand" type="text" autocomplete="organization" placeholder="예: 스튜디오 ○○"></div>
+          <div><label for="f-site">홈페이지 주소</label><input id="f-site" type="text" inputmode="url" autocomplete="url" placeholder="https://"></div>
+          <div><label for="f-ig">인스타그램 주소</label><input id="f-ig" type="text" inputmode="url" placeholder="@ 또는 https://instagram.com/"></div>
+          <div><label for="f-name">담당자 이름 <i>선택</i></label><input id="f-name" type="text" autocomplete="name"></div>
+          <div><label for="f-memo">하고 싶은 말 <i>선택</i></label><textarea id="f-memo" placeholder="대표 상품, 궁금한 점"></textarea></div>
+          <a class="btn" id="f-send" href="mailto:b2b@vorblick.co.kr">메일 열기</a>
+          <p class="hint">누르면 쓰시는 메일 앱에 내용이 채워집니다. 여기에는 저장되지 않습니다.</p>
+        </form>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -584,6 +647,18 @@ footer img{width:56px;opacity:.45}
     $('o-pay').textContent=won(v);
     $('b-pay').style.width=(v/10000)+'%';
   });
+
+  var brand='';
+  try{brand=(new URLSearchParams(location.search).get('b')||'').trim().slice(0,40)}catch(e){}
+  if(brand){var f=$('for');f.textContent=brand+'님을 위한 입점 안내';f.hidden=false;$('f-brand').value=brand}
+  function meet(){
+    var n=brand||$('f-brand').value.trim();
+    var subject='보블릭 입점 미팅'+(n?' · '+n:'');
+    var body=['브랜드 이름: '+n,'미팅 방식: 한남동 쇼룸 / 화상 (하나만 남겨 주세요)','가능한 시간 (두세 개):','- ','- ','- ','대표 상품 링크: ','','(선택) 정가와 온라인 할인 규정, 희망 공급가, 발송 방식:',''].join('\n');
+    $('m-send').href='mailto:b2b@vorblick.co.kr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  }
+  $('f-brand').addEventListener('input',meet);
+  meet();
 
   var ids=['f-brand','f-site','f-ig','f-name','f-memo'];
   function mail(){
