@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보블릭 입점 안내</title>
+<meta name="description" content="하이엔드 가구를 고르던 고객이 당신의 브랜드를 만납니다. 리빙 레이블 보블릭 입점 안내.">
+<meta property="og:title" content="보블릭 입점 안내">
+<meta property="og:description" content="하이엔드 가구를 고르던 고객이 당신의 브랜드를 만납니다.">
+<meta property="og:image" content="https://jojopark-beep.github.io/vblk-brands/img/h-e1027.jpg">
+<meta property="og:type" content="website">
+<style>
+@font-face{font-family:"VSans";src:url("fonts/pretendard-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"VSans";src:url("fonts/pretendard-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"VSans";src:url("fonts/pretendard-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"VSans";src:url("fonts/pretendard-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{
+  /* 서체 한 종. 왼쪽 정렬 큰 제목과 회색 본문, 흰 면·옅은 회색 면·먹색 면만 번갈아 쓴다. 강조색 없음, 누를 수 있는 것은 먹색 */
+  color-scheme:light;
+  --ink:#15171A; --t1:#15171A; --t2:#565D66; --t3:#9299A1; --line:#E6E8EA;
+  --bg:#FFFFFF; --bg2:#F6F7F8; --bg3:#EEF0F2; --card:#FFFFFF;
+  --on-ink:#FFFFFF; --on-ink-2:rgba(255,255,255,.6); --on-ink-line:rgba(255,255,255,.16);
+  --sans:"VSans","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --sys:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --pad:24px; --w:1120px; --sec:clamp(104px,13vw,184px); --r:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+html,body{margin:0}
+body{background:var(--bg);color:var(--t2);font-family:var(--sans);font-weight:500;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ol,ul,dl,dd,dt,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:calc(var(--w) + var(--pad)*2);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+section{padding:var(--sec) 0}
+
+.h1{font-size:clamp(29px,6.4vw,76px);font-weight:700;line-height:1.18;letter-spacing:-.025em;color:var(--t1)}
+.h2{font-size:clamp(30px,4.4vw,52px);font-weight:700;line-height:1.24;letter-spacing:-.02em;color:var(--t1);text-wrap:balance}
+.sub{font-size:clamp(17px,1.6vw,19px);line-height:1.65;color:var(--t2);margin-top:20px;max-width:30em}
+.eyebrow{display:block;font-size:15px;font-weight:600;color:var(--t3);margin-bottom:16px}
+.head{margin-bottom:clamp(48px,6vw,80px)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;font-size:16px;font-weight:600;line-height:1;padding:18px 24px;border-radius:12px;transition:background .15s,transform .15s}
+.btn:hover{background:#2c3036}
+.btn:active{transform:scale(.98)}
+.btn.soft{background:var(--bg3);color:var(--t1)}
+.btn.soft:hover{background:#e3e6e9}
+.btn.sm{font-size:14px;padding:11px 15px;border-radius:9px}
+.btn.white{background:#fff;color:var(--ink)}
+.btn.white:hover{background:#eceef0}
+
+/* 메뉴 */
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px)}
+.nav .wrap{height:64px;display:flex;align-items:center;justify-content:space-between}
+.nav img{width:64px}
+.nav ul{display:flex;gap:4px;align-items:center;font-size:15px;font-weight:600;color:var(--t2)}
+.nav li a:not(.btn){padding:8px 12px;border-radius:8px;transition:background .15s}
+.nav li a:not(.btn):hover{background:var(--bg3);color:var(--t1)}
+.nav li:last-child{margin-left:10px}
+
+/* 표지 */
+.hero{padding:clamp(64px,9vw,128px) 0 clamp(64px,8vw,104px)}
+.hero p{font-size:clamp(17px,1.8vw,21px);margin-top:28px;color:var(--t2);max-width:34em}
+.hero .go{display:flex;gap:8px;margin-top:40px;flex-wrap:wrap}
+.hero figure{margin-top:clamp(56px,8vw,104px);border-radius:var(--r);overflow:hidden;aspect-ratio:2/1;background:var(--bg3)}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:8px}
+.facts li{padding:28px 0 0;border-top:1px solid var(--line);margin-top:28px}
+.facts li+li{padding-left:28px}
+.facts b{display:block;font-size:clamp(20px,2.2vw,26px);font-weight:700;color:var(--t1);line-height:1.35;letter-spacing:-.01em}
+.facts span{display:block;font-size:15px;color:var(--t3);margin-top:4px}
+
+/* 할 일 */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps li{background:var(--bg2);border-radius:var(--r);padding:clamp(28px,3vw,40px);min-height:260px;display:flex;flex-direction:column}
+.steps b{font-size:15px;font-weight:600;color:var(--t3)}
+.steps h3{font-size:clamp(22px,2.3vw,28px);font-weight:700;line-height:1.36;color:var(--t1);letter-spacing:-.015em;margin-top:auto;padding-top:48px}
+.steps p{margin-top:10px;font-size:16px}
+.rest{margin-top:16px;background:var(--ink);color:var(--on-ink-2);border-radius:var(--r);padding:clamp(32px,4vw,56px);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(28px,5vw,72px);align-items:start}
+.rest h3{font-size:clamp(26px,3.2vw,40px);font-weight:700;line-height:1.28;letter-spacing:-.02em;color:#fff}
+.rest ul{display:grid}
+.rest li{display:flex;justify-content:space-between;gap:20px;padding:17px 0;border-top:1px solid var(--on-ink-line);font-size:17px}
+.rest li:last-child{border-bottom:1px solid var(--on-ink-line)}
+.rest li b{color:#fff;font-weight:600}
+.rest li span{text-align:right;font-size:15px}
+
+/* 비교 */
+.cmp-t{font-size:clamp(26px,3.2vw,40px);font-weight:700;line-height:1.28;letter-spacing:-.02em;color:var(--t1);margin:clamp(64px,8vw,104px) 0 28px}
+.cmp{border-radius:var(--r);overflow:hidden;background:var(--bg2)}
+.cmp li{display:grid;grid-template-columns:.8fr 1.1fr 1.2fr}
+.cmp li>*{padding:20px clamp(18px,2.6vw,32px);font-size:16px;line-height:1.5}
+.cmp li+li>*{border-top:1px solid var(--line)}
+.cmp b{font-weight:700;color:var(--t1)}
+.cmp span{color:var(--t3)}
+.cmp em{font-style:normal;font-weight:600;color:#fff;background:var(--ink)}
+.cmp li+li em{border-top-color:var(--on-ink-line)}
+.cmp .hd>*{font-size:14px;font-weight:700;color:var(--t3);padding-top:22px;padding-bottom:18px}
+.cmp .hd em{color:#fff;font-size:15px}
+.cmp .same em{font-weight:500;color:var(--on-ink-2)}
+.cmp-n{margin-top:14px;font-size:14px;color:var(--t3)}
+
+/* 쇼룸 */
+.space{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.space figure{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--bg3)}
+.space img{width:100%;height:100%;object-fit:cover}
+.pts{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,4vw,56px);margin-top:clamp(48px,6vw,72px)}
+.pts li{border-top:2px solid var(--ink);padding-top:22px}
+.pts h3{font-size:clamp(19px,2vw,23px);font-weight:700;color:var(--t1);line-height:1.42;letter-spacing:-.01em}
+.pts p{margin-top:10px;font-size:16px}
+.gray .cards li{background:var(--card)}
+.gray .cards .tag{background:var(--bg2)}
+.line{border-top:1px solid var(--line)}
+
+/* 정산 계산기 */
+.gray{background:var(--bg2)}
+.sim{display:grid;grid-template-columns:1fr 1.1fr;gap:16px;align-items:stretch}
+.panel{background:var(--card);border-radius:var(--r);padding:clamp(28px,3.4vw,44px)}
+.field+.field{margin-top:36px}
+.field>span{display:block;font-size:15px;font-weight:600;color:var(--t3);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font-size:16px;font-weight:600;color:var(--t2);background:var(--bg2);border-radius:10px;padding:13px 16px;line-height:1;transition:background .15s,color .15s}
+.chips button:hover{background:var(--bg3)}
+.chips button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.panel .note{margin-top:36px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--t3)}
+.out{background:var(--ink);color:var(--on-ink-2);display:flex;flex-direction:column}
+.out .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:16px}
+.out .row b{color:#fff;font-weight:600;font-size:18px}
+.bar{height:10px;border-radius:5px;background:rgba(255,255,255,.1);margin:12px 0 26px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:5px;background:rgba(255,255,255,.42);transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.bar.fix i{background:#fff}
+.out .total{margin-top:auto;padding-top:28px;border-top:1px solid var(--on-ink-line)}
+.out .total span{display:flex;align-items:center;gap:10px;font-size:15px}
+.out .total em{font-style:normal;font-size:12px;font-weight:700;color:var(--ink);background:#fff;border-radius:6px;padding:4px 8px;line-height:1.2}
+.out .total strong{display:block;margin-top:8px;font-size:clamp(36px,4.8vw,56px);font-weight:700;line-height:1.1;letter-spacing:-.03em;color:#fff}
+
+.exk{display:inline-block;font-size:13px;font-weight:700;color:var(--t2);background:var(--bg2);border-radius:7px;padding:5px 9px;line-height:1.2;margin-bottom:14px}
+.ex li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:16px}
+.ex li:last-child{border-bottom:1px solid var(--line)}
+.ex li i{font-style:normal;font-size:13px;color:var(--t3);margin-left:6px}
+.ex li b{color:var(--t1);font-weight:700;white-space:nowrap}
+/* 조건 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cards li{background:var(--bg2);border-radius:var(--r);padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;min-height:250px}
+.cards .tag{align-self:flex-start;font-size:13px;font-weight:700;color:var(--t2);background:var(--card);border-radius:7px;padding:5px 9px;line-height:1.2}
+.cards .tag.soon{background:var(--ink);color:#fff}
+.cards h3{font-size:clamp(21px,2.1vw,25px);font-weight:700;line-height:1.38;color:var(--t1);letter-spacing:-.015em;padding-top:64px}
+.cards p{margin-top:10px;font-size:16px}
+
+/* 브랜드 */
+.dark{background:var(--ink);color:var(--on-ink-2)}
+.dark .h2{color:#fff}
+.dark .eyebrow{color:var(--on-ink-2)}
+.dark .sub{color:var(--on-ink-2)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.shots figure{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#22252a}
+.shots img{width:100%;height:100%;object-fit:cover}
+.names{display:flex;flex-wrap:wrap;gap:6px 0;margin-top:clamp(56px,7vw,88px);font-size:clamp(20px,2.6vw,34px);font-weight:600;line-height:1.4;letter-spacing:-.02em;color:#fff}
+.names li:not(:last-child)::after{content:"·";color:rgba(255,255,255,.3);margin:0 .45em}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:clamp(64px,8vw,104px)}
+.nums div{border-top:1px solid var(--on-ink-line);padding-top:24px}
+.nums b{display:block;font-size:clamp(34px,4.6vw,56px);font-weight:700;line-height:1.15;color:#fff;letter-spacing:-.03em}
+.nums span{display:block;margin-top:6px;font-size:15px}
+.src{margin-top:28px;font-size:13px;color:var(--on-ink-2);opacity:.7}
+#next .nums{margin-top:0;grid-template-columns:repeat(3,1fr)}
+.vis-t{margin-top:clamp(72px,9vw,120px);font-size:clamp(24px,3.2vw,40px);font-weight:700;line-height:1.3;letter-spacing:-.02em;color:#fff}
+.vis{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,4vw,56px);margin-top:clamp(40px,5vw,64px)}
+.vis li{border-top:1px solid var(--on-ink-line);padding-top:24px;font-size:16px}
+.vis.keep{margin-top:clamp(48px,6vw,72px)}
+.vis b{display:block;color:#fff;font-weight:700;font-size:clamp(19px,2vw,23px);line-height:1.42;margin-bottom:8px}
+@media (max-width:860px){.vis{grid-template-columns:1fr;gap:28px}}
+
+/* 파트너 화면 */
+.duo{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(32px,6vw,88px);align-items:center}
+.duo .head{margin-bottom:0}
+.screen{background:var(--card);border-radius:var(--r);box-shadow:0 1px 2px rgba(21,23,26,.04),0 24px 64px -24px rgba(21,23,26,.18);border:1px solid var(--line);overflow:hidden}
+.screen .top{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;border-bottom:1px solid var(--line);font-size:13px;font-weight:600;color:var(--t3)}
+.screen .top img{width:44px}
+.screen .sum{display:grid;grid-template-columns:1.3fr 1fr 1fr;border-bottom:1px solid var(--line)}
+.screen .sum div{padding:22px 24px}
+.screen .sum div+div{border-left:1px solid var(--line)}
+.screen .sum span{display:block;font-size:13px;color:var(--t3)}
+.screen .sum b{display:block;margin-top:4px;font-size:clamp(20px,2.4vw,28px);font-weight:700;color:var(--t1);letter-spacing:-.02em;line-height:1.25}
+.orders li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;padding:16px 24px;border-bottom:1px solid var(--line);font-size:15px}
+.orders li:last-child{border-bottom:0}
+.orders b{color:var(--t1);font-weight:600}
+.orders small{grid-column:1;font-size:13px;color:var(--t3)}
+.orders .st{grid-column:2;grid-row:1/3;font-size:13px;font-weight:700;border-radius:8px;padding:8px 11px;line-height:1.2;background:var(--bg2);color:var(--t2);white-space:nowrap}
+.orders .st.do{background:var(--ink);color:#fff}
+.sample{margin-top:14px;font-size:13px;color:var(--t3);text-align:right}
+
+/* 스토어와 포털 */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+.two article{background:var(--bg2);border-radius:var(--r);padding:clamp(28px,3.4vw,44px);display:flex;flex-direction:column}
+.two .tag{align-self:flex-start;font-size:13px;font-weight:700;color:var(--t2);background:var(--card);border-radius:7px;padding:5px 9px;line-height:1.2}
+.two h3{font-size:clamp(23px,2.6vw,32px);font-weight:700;line-height:1.3;letter-spacing:-.02em;color:var(--t1);margin-top:28px}
+.two article>p{margin-top:12px;font-size:16px;min-height:5em}
+.two .screen{margin-top:28px;flex:1;display:flex;flex-direction:column}
+.two .shop{flex:1}
+.shop{display:grid;grid-template-columns:1fr 1fr;min-height:260px}
+.shop .ph{background:linear-gradient(135deg,#EDE8E0,#DDD6CA);display:flex;align-items:flex-end;padding:14px}
+.shop .ph span{font-size:12px;font-weight:600;color:#8d8578}
+.shop .info{padding:24px;display:flex;flex-direction:column;gap:6px}
+.shop small{font-size:13px;color:var(--t3)}
+.shop b{font-size:18px;font-weight:700;color:var(--t1);line-height:1.35}
+.shop em{font-style:normal;font-size:17px;font-weight:600;color:var(--t1)}
+.shop .buy,.shop .chat{display:block;text-align:center;font-size:14px;font-weight:700;border-radius:9px;padding:12px;line-height:1.2}
+.shop .buy{margin-top:auto;background:var(--ink);color:#fff}
+.shop .chat{background:var(--bg2);color:var(--t2)}
+.gray .pts li{border-top-color:var(--ink)}
+
+/* 문의 */
+.ask{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,6vw,88px);align-items:start}
+.ask .head{margin-bottom:0}
+.ask .direct{margin-top:40px;font-size:15px;color:var(--t3)}
+.ask .direct a{display:block;font-size:clamp(20px,2.2vw,26px);font-weight:700;color:var(--t1);letter-spacing:-.01em;margin-top:2px}
+form{background:var(--bg2);border-radius:var(--r);padding:clamp(24px,3.4vw,44px);display:grid;gap:18px}
+form label{display:block;font-size:14px;font-weight:600;color:var(--t2);margin-bottom:8px}
+form label i{font-style:normal;font-weight:500;color:var(--t3)}
+form input,form textarea{width:100%;font-family:var(--sys);font-size:16px;color:var(--t1);background:var(--card);border:1px solid transparent;border-radius:12px;padding:15px 16px;line-height:1.4;transition:border-color .15s}
+form input:hover,form textarea:hover{border-color:var(--line)}
+form input:focus,form textarea:focus{outline:none;border-color:var(--ink)}
+form textarea{min-height:96px;resize:vertical}
+form ::placeholder{color:#b3b9bf}
+form .btn{margin-top:6px;width:100%}
+form .hint{font-size:13px;color:var(--t3);text-align:center}
+
+.faq{display:grid;border-bottom:1px solid var(--line)}
+.faq div{display:grid;grid-template-columns:1fr 1.2fr;gap:8px clamp(24px,5vw,72px);border-top:1px solid var(--line);padding:26px 0}
+.faq dt{font-size:clamp(18px,1.9vw,21px);font-weight:700;color:var(--t1);line-height:1.45;letter-spacing:-.01em}
+.faq dd{font-size:17px}
+@media (max-width:860px){.faq div{grid-template-columns:1fr;padding:22px 0}}
+
+
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:14px;color:var(--t3)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer img{width:56px;opacity:.45}
+
+@media (max-width:860px){
+  .nav li:not(:last-child){display:none}
+  .hero figure{aspect-ratio:4/3}
+  .facts{grid-template-columns:1fr;margin-top:28px}
+  .facts li{margin-top:0;padding:20px 0}
+  .facts li+li{padding-left:0}
+  .steps,.cards,.sim,.duo,.ask,.rest,.two{grid-template-columns:1fr}
+  .two article>p{min-height:0}
+  .shop{min-height:220px}
+  .cmp li{grid-template-columns:1fr 1fr}
+  .cmp li b{grid-column:1/-1;padding-bottom:0;border-top:1px solid var(--line)}
+  .cmp li:first-child{display:none}
+  .cmp li span,.cmp li em{border-top:0!important;font-size:15px;padding-top:10px}
+  .cmp li span::before{content:"다른 플랫폼";display:block;font-size:12px;font-weight:700;color:var(--t3);margin-bottom:2px}
+  .cmp li em::before{content:"보블릭 입점";display:block;font-size:12px;font-weight:700;color:var(--on-ink-2);margin-bottom:2px}
+  .cmp li em{border-radius:12px 0 0 0}
+  .space{grid-template-columns:1fr 1fr}
+  .space figure:last-child{display:none}
+  .pts{grid-template-columns:1fr;gap:32px}
+  .steps li,.cards li{min-height:0}
+  .steps h3,.cards h3{padding-top:28px}
+  .shots{grid-template-columns:1fr 1fr}
+  .shots figure:last-child{display:none}
+  .nums{grid-template-columns:1fr 1fr;gap:32px 20px}
+  #next .nums{grid-template-columns:1fr 1fr}
+  .screen .sum{grid-template-columns:1fr 1fr}
+  .screen .sum div:first-child{grid-column:1/-1;border-bottom:1px solid var(--line)}
+  .screen .sum div:nth-child(2){border-left:0}
+  .duo .head,.ask .head{margin-bottom:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.bar i,.chips button{transition:none}}
+.manifesto{max-width:760px}.manifesto p{font-size:clamp(17px,1.5vw,19px);line-height:1.85;color:var(--t2);margin-top:20px}.manifesto p:first-child{margin-top:0}.manifesto p.sig{margin-top:36px;font-weight:700;color:var(--t1)}.manifesto p.slogan{margin-top:6px;font-weight:600;color:var(--t1)}
+
+/* 모바일 다듬기 */
+@media (max-width:860px){
+  section{padding:76px 0}
+  .head{margin-bottom:36px}
+  .hero{padding:48px 0 64px}
+  .hero figure{margin-top:44px}
+  .cmp-t{margin:56px 0 20px}
+  .cmp li{display:block;padding:18px 18px 20px}
+  .cmp li+li{border-top:1px solid var(--line)}
+  .cmp li>*{display:block;padding:0!important;border-top:0!important}
+  .cmp li b{font-size:16px;margin-bottom:10px}
+  .cmp li span{font-size:14px;line-height:1.5}
+  .cmp li em{margin-top:10px;border-radius:12px!important;padding:12px 14px!important;font-size:15px;line-height:1.5}
+  .cmp .same em{color:#fff}
+  .nums b{font-size:34px}
+  .steps h3{padding-top:20px}
+  .ex li i{display:block;margin:2px 0 0}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="바로가기">
+  <div class="wrap">
+    <a href="#top"><img src="img/logo-ink.png" alt="vblk"></a>
+    <ul>
+      <li><a href="#label">리빙 레이블</a></li>
+      <li><a href="#brands">왜 보블릭</a></li>
+      <li><a href="#how">하는 일</a></li>
+      <li><a href="#pay">정산</a></li>
+      <li><a href="#tools">스토어·포털</a></li>
+      <li><a href="#space">쇼룸·컨설팅</a></li>
+      <li><a class="btn sm" href="#contact">입점 문의</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1 class="h1">하이엔드 가구를 고르던 고객이<br>당신의 브랜드를 만납니다</h1>
+    <p>보블릭은 Herman Miller, Cassina, USM, Knoll 같은 하이엔드 수입 가구를 유통해 온 리빙 레이블입니다. 보블릭 스토어에 브랜드 페이지를 열어 드리고, 브랜드가 가진 상세 페이지를 토대로 보블릭이 더 다듬습니다. 상품 등록과 진열, 콘텐츠, 광고, 구매 상담도 보블릭이 맡습니다. 한남동 쇼룸과 가구 컨설팅에서도 브랜드를 함께 제안합니다.</p>
+    <div class="go">
+      <a class="btn" href="#contact">입점 문의하기</a>
+      <a class="btn soft" href="#pay">정산 방식 보기</a>
+    </div>
+    <figure><img src="img/h-e1027.jpg" alt="아일린 그레이의 집 E-1027 거실. 흰 비벤덤 의자와 둥근 러그, 긴 의자가 놓여 있다"></figure>
+    <ul class="facts">
+      <li><b>입점비 0원</b><span>들어올 때 내는 비용이 없습니다</span></li>
+      <li><b>공급가는 미리 정합니다</b><span>한 번 정하고, 필요하면 상품별로</span></li>
+      <li><b>정산은 공급가 그대로</b><span>한 달에 한 번, 팔린 만큼</span></li>
+    </ul>
+  </div>
+</header>
+
+<section id="label">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">리빙 레이블</span>
+      <h2 class="h2">보블릭은<br>리빙 레이블입니다</h2>
+    </div>
+    <div class="manifesto">
+      <p>음악에는 레이블이 있습니다. 좋은 음악을 먼저 알아보고, 그 음악이 더 멀리 가도록 곁에서 함께 키우는 곳입니다. 한국의 음악이 세계로 나간 길에도 레이블이 있었습니다.</p>
+      <p>리빙도 다르지 않습니다. 한국의 리빙 브랜드는 대개 규모가 크지 않고, 몇 사람이 꾸려 가는 곳도 많습니다. 반짝이는 제품과 뾰족한 생각은 바로 그런 곳에서 나옵니다. 혼자서는 닿기 어려운 곳도 여럿이 함께하면 닿을 수 있습니다.</p>
+      <p>보블릭은 그 브랜드들이 함께 설 수 있게 하는 레이블입니다. 브랜드의 이름과 색깔은 언제나 브랜드의 것입니다. 보블릭이 맡는 일은 브랜드가 혼자서는 하기 어려운 일, 곧 보여 주고, 알리고, 파는 일입니다. 좋은 브랜드를 고르고, 그 브랜드가 사람들의 집에 닿을 때까지 고객을 만나는 길을 함께 엽니다.</p>
+      <p>보블릭은 하이엔드 수입 가구를 유통하며 시작했고, 그 일은 앞으로도 계속됩니다. 한남동 쇼룸에서 오래 사랑받아 온 유럽 가구를 소개하며 고르는 눈과 파는 경험을 쌓았습니다. 그 가구들은 이미 고객의 집에 단단한 자리를 가지고 있습니다. 보블릭은 그 옆에 좋은 한국 리빙 브랜드를 같은 무게로 나란히 앉히고, 함께 보여 주고 싶습니다.</p>
+      <p>결이 맞는 브랜드들이 한곳에 모이면 고객에게는 다시 찾아올 이유가 생깁니다. 그 위에 쇼룸과 콘텐츠, 판매 기록을 쌓아, 함께 클수록 각 브랜드의 자리도 단단해지는 구조를 만듭니다.</p>
+      <p>편집숍은 고르는 곳이고, 플랫폼은 자리를 내어 주는 곳입니다. 레이블은 고른 브랜드가 실제로 자라는 데까지 함께 갑니다. 보블릭이 스스로를 리빙 레이블이라고 부르는 이유입니다.</p>
+      <p>레이블이 함께하는 것은 브랜드만이 아닙니다. 음악 레이블이 아티스트와 함께하듯, 보블릭은 리빙과 라이프스타일을 자기 언어로 보여 주는 사람들과도 함께합니다. 집과 물건에 대한 콘텐츠를 만드는 크리에이터, 취향으로 이름이 알려진 사람들입니다. 좋은 물건을 만드는 브랜드와 그것을 잘 보여 주는 사람이 한 레이블 안에서 만나면, 물건은 더 멀리, 더 자연스럽게 사람들의 집에 닿습니다.</p>
+      <p>보블릭이 하는 일은 예술 활동이 아니라 비즈니스입니다. 좋은 취향도 팔려서 누군가의 집에 놓일 때 비로소 힘을 가집니다. 보블릭은 더 적은 비용으로, 더 빠르게, 더 많은 브랜드가 팔리는 구조를 만드는 데 부단히 공을 들입니다. 브랜드가 만드는 일에 마음을 쏟는 동안, 그다음 과정은 보블릭이 계속 더 효율적으로 만들어 갑니다.</p>
+      <p>가구에서 리빙, 라이프스타일까지, 그 브랜드들과 함께 세계로 나갑니다. 한국에서 고르고 키워 본 기록을 들고, 가까운 도시부터 하나씩.</p>
+      <p class="sig">리빙 레이블, 보블릭.</p>
+      <p class="slogan">아름다운 것이 가장 유용합니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="brands">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">왜 보블릭인가</span>
+      <h2 class="h2">어디에 놓이는지가<br>브랜드의 첫인상입니다</h2>
+      <p class="sub">브랜드의 인상은 어디에, 무엇 옆에 놓이는지에서 정해집니다. 보블릭은 하이엔드 브랜드를 주축으로 하면서, 3년 전부터 한국 브랜드를 함께 소개해 왔습니다. 이제 가구를 넘어 리빙 전반으로 넓힙니다. 입점 브랜드는 아래 브랜드와 같은 스토어에 놓입니다.</p>
+    </div>
+    <div class="shots">
+      <figure><img src="img/b-cassina.jpg" alt="밝은 방 창가에 놓인 청록색 안락의자 두 개와 낮은 테이블"></figure>
+      <figure><img src="img/b-gubi.jpg" alt="붉은 벽 앞에 놓인 밝은 색 소파와 낮은 테이블, 종이 갓 조명"></figure>
+      <figure><img src="img/b-usm.jpg" alt="주황색 벽 앞에 놓인 금속 프레임 선반과 흰 바닥"></figure>
+    </div>
+    <ul class="vis keep">
+      <li><b>자리를 가려 온 브랜드들</b>프리미엄으로 자리 잡은 국내 리빙 브랜드 가운데는 처음 놓일 자리를 가려 고른 곳이 많습니다. 수입 가구를 다루는 곳이 그런 자리였습니다.</li>
+      <li><b>같은 결끼리 놓입니다</b>보블릭은 10년 가까이 하이엔드 가구를 다뤘습니다. 입점 브랜드 옆에는 같은 결의 상품이 놓입니다.</li>
+      <li><b>보는 사람이 다릅니다</b>보블릭 고객은 결혼과 이사를 앞두고 집을 새로 채우려는 사람들입니다. 가구를 고르다가 옆 칸의 리빙을 함께 봅니다.</li>
+    </ul>
+    <ul class="names">
+      <li>Herman Miller</li><li>Cassina</li><li>USM</li><li>Knoll</li><li>Vitra</li><li>GUBI</li><li>Artek</li><li>Louis Poulsen</li><li>Flos</li><li>Artemide</li><li>Davide Groppi</li><li>Tacchini</li><li>Zanat</li><li>Wendelbo</li><li>Cherner</li><li>Bordbar</li><li>Lange Production</li><li>L&amp;C Stendal</li>
+    </ul>
+    <div class="nums">
+      <div><b>10년</b><span>하이엔드 가구를 다뤄 온 시간 (약)</span></div>
+      <div><b>5,000여 개</b><span>지금 판매 중인 상품 (옵션 포함 약 4만 개). 한국 리빙 브랜드와 함께 크게 늘려 갑니다</span></div>
+      <div><b>90~100만</b><span>평균 주문 금액 (원)</span></div>
+      <div><b>9.8만</b><span>인스타그램 팔로워</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">하는 일</span>
+      <h2 class="h2">브랜드가 할 일은<br>세 가지입니다</h2>
+      <p class="sub" style="max-width:36em">큰 플랫폼에 입점해 본 브랜드라면 압니다. 플랫폼마다 상세 페이지를 다시 만들고, 기획전에 맞춰 할인을 정하고, 노출을 위해 광고비를 쓰고, 문의에 답하다 보면 정작 만드는 일에 쓸 시간이 줄어듭니다. 보블릭은 그 수고로움을 잘 압니다. 그래서 그 일을 덜어 드리는 데서 시작합니다.</p>
+    </div>
+    <ol class="steps">
+      <li><b>1</b><h3>공급가를<br>정합니다</h3><p>공급가를 한 번 정하면 됩니다. 필요에 따라 상품별로 정할 수도 있습니다.</p></li>
+      <li><b>2</b><h3>주문이 오면<br>고객에게 보냅니다</h3><p>송장 번호만 넣으면 됩니다.</p></li>
+      <li><b>3</b><h3>매달 정산을<br>받습니다</h3><p>팔린 만큼, 공급가 그대로 받습니다.</p></li>
+    </ol>
+    <h3 class="cmp-t">나머지는 보블릭이 합니다</h3>
+    <ul class="cmp">
+      <li class="hd"><b>일</b><span>다른 플랫폼에 입점하면</span><em>보블릭에 입점하면</em></li>
+      <li><b>브랜드 페이지와 상세 페이지</b><span>브랜드가 만들어 올립니다</span><em>보블릭 스토어에 브랜드 페이지를 열고, 기존 상세 페이지를 토대로 보블릭이 더 다듬습니다</em></li>
+      <li><b>상품 등록과 진열</b><span>브랜드가 직접 올리고 배치합니다</span><em>상품 등록부터 진열까지 보블릭이 해 둡니다</em></li>
+      <li><b>콘텐츠와 광고</b><span>노출을 늘리려면 브랜드가 광고비를 씁니다</span><em>보블릭이 만들고 집행합니다</em></li>
+      <li><b>상품 문의와 구매 상담</b><span>브랜드가 답합니다</span><em>보블릭이 맡습니다</em></li>
+      <li><b>쇼룸과 컨설팅 제안</b><span>대개 온라인에서만 소개됩니다</span><em>보블릭 쇼룸과 컨설팅에서 제안합니다</em></li>
+      <li><b>정산</b><span>판매가에서 수수료를 뺀 금액을 받습니다</span><em>미리 정한 공급가 그대로 받습니다. 회원 혜택·프로모션 비용은 보블릭이 냅니다</em></li>
+      <li class="same"><b>재고와 발송</b><span>브랜드가 합니다</span><em>브랜드가 합니다. 송장 번호만 입력합니다</em></li>
+    </ul>
+    <p class="cmp-n">보블릭은 재고를 미리 받지 않습니다. 어떤 상품을 광고할지는 보블릭이 정합니다. 다른 플랫폼은 일반적인 온라인 입점 기준이며, 플랫폼마다 다를 수 있습니다.</p>
+  </div>
+</section>
+
+<section class="gray" id="pay">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">정산</span>
+      <h2 class="h2">어떻게 팔려도<br>정산은 공급가 그대로입니다</h2>
+      <p class="sub">판매가는 브랜드의 가격 규정을 먼저 따릅니다. 정가와 온라인 최대 할인율을 지켜 판매가를 걸고, 그 안에서 보블릭 회원 등급 혜택이나 프로모션에 따라 실제 결제 금액이 조금씩 달라질 수 있습니다. 그래도 브랜드가 받는 금액은 처음 정한 공급가 하나입니다.</p>
+    </div>
+    <div class="sim">
+      <div class="panel">
+        <span class="exk">예시</span>
+        <ul class="ex">
+          <li><span>정가 <i>브랜드 규정</i></span><b>1,000,000원</b></li>
+          <li><span>온라인 최대 할인 10% <i>브랜드 규정</i></span><b>900,000원</b></li>
+          <li><span>공급가 <i>함께 정한 금액</i></span><b>600,000원</b></li>
+        </ul>
+        <div class="field" style="margin-top:32px">
+          <span id="lb-case">판매 상황</span>
+          <div class="chips" role="group" aria-labelledby="lb-case" id="case">
+            <button type="button" data-v="900000" aria-pressed="true">노출 판매가 그대로</button>
+            <button type="button" data-v="880000" aria-pressed="false">회원 등급 혜택</button>
+            <button type="button" data-v="860000" aria-pressed="false">프로모션 기획</button>
+          </div>
+        </div>
+        <p class="note">예시입니다. 금액과 혜택 폭은 설명을 위한 것입니다.</p>
+      </div>
+      <div class="panel out" aria-live="polite">
+        <div class="row"><span>고객이 결제한 금액</span><b id="o-pay">900,000원</b></div>
+        <div class="bar"><i id="b-pay" style="width:90%"></i></div>
+        <div class="row"><span>브랜드 정산 금액</span><b>600,000원</b></div>
+        <div class="bar fix"><i style="width:60%"></i></div>
+        <div class="total">
+          <span>브랜드가 받는 금액 <em>변동 없음</em></span>
+          <strong>600,000원</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">스토어와 포털</span>
+      <h2 class="h2">고객은 스토어를,<br>브랜드는 포털을 봅니다</h2>
+      <p class="sub">보블릭에는 화면이 두 개 있습니다. 고객이 사는 곳과 브랜드가 관리하는 곳입니다.</p>
+    </div>
+    <div class="two">
+      <article>
+        <span class="tag">보블릭 스토어 · 고객이 보는 곳</span>
+        <h3>상품이 놓이고<br>팔리는 곳입니다</h3>
+        <p>vorblick.co.kr. 입점 브랜드의 상품이 하이엔드 가구와 같은 스토어에 올라갑니다. 이 화면은 보블릭이 만들고 운영합니다.</p>
+        <div class="screen" role="img" aria-label="보블릭 스토어 상품 화면 예시. 상품 사진 자리와 이름, 가격, 구매 버튼, 상담 버튼이 보입니다">
+          <div class="top"><img src="img/logo-ink.png" alt=""><span>스토어</span></div>
+          <div class="shop">
+            <div class="ph"><span>상품 사진</span></div>
+            <div class="info">
+              <small>입점 브랜드</small>
+              <b>오크 사이드 테이블</b>
+              <em>320,000원</em>
+              <span class="buy">구매하기</span>
+              <span class="chat">구매 상담</span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article>
+        <span class="tag">브랜드 포털 · 브랜드가 보는 곳</span>
+        <h3>주문, 송장, 정산을<br>한 화면에서 봅니다</h3>
+        <p>들어온 주문에 송장 번호를 넣고, 이번 달 정산 예정 금액을 확인합니다. 브랜드가 쓰는 화면은 이것 하나입니다.</p>
+        <div class="screen" role="img" aria-label="브랜드 포털 화면 예시. 이번 달 정산 예정 금액과 주문 목록이 보입니다">
+          <div class="top"><img src="img/logo-ink.png" alt=""><span>브랜드 포털</span></div>
+          <div class="sum">
+            <div><span>이번 달 정산 예정</span><b>2,860,000원</b></div>
+            <div><span>새 주문</span><b>2건</b></div>
+            <div><span>배송 중</span><b>5건</b></div>
+          </div>
+          <ul class="orders">
+            <li><b>오크 사이드 테이블</b><small>오늘 주문 · 1개</small><span class="st do">송장 입력</span></li>
+            <li><b>린넨 쿠션 커버 2개 세트</b><small>오늘 주문 · 1개</small><span class="st do">송장 입력</span></li>
+            <li><b>세라믹 테이블 램프</b><small>어제 발송 · 1개</small><span class="st">배송 중</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <p class="sample">두 화면 모두 예시입니다. 상품과 금액은 설명을 위한 것입니다.</p>
+  </div>
+</section>
+
+<section class="gray" id="space">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">쇼룸·컨설팅</span>
+      <h2 class="h2">온라인에서만<br>팔지 않습니다</h2>
+      <p class="sub">보블릭은 한남동 쇼룸을 운영하고 가구 컨설팅을 직접 합니다. 입점 브랜드는 공간에 놓일 가구를 고르는 자리에서도 함께 제안됩니다.</p>
+    </div>
+    <div class="space">
+      <figure><img src="img/s-exterior.jpg" alt="해 질 무렵의 보블릭 한남동 쇼룸 건물. 흰 외벽에 붉은 계단이 보입니다"></figure>
+      <figure><img src="img/s-lounge.jpg" alt="쇼룸 안 콘크리트 벽 앞에 놓인 흰 소파와 조명"></figure>
+      <figure><img src="img/s-c50a.jpg" alt="쇼룸 한 층에 놓인 검은 가죽 소파와 낮은 의자"></figure>
+    </div>
+    <ul class="pts">
+      <li><h3>한남동 쇼룸</h3><p>고객이 가구를 직접 보고 상담하는 공간입니다. 결혼과 이사를 앞둔 고객이 시간을 들여 집 전체를 고릅니다.</p></li>
+      <li><h3>가구 컨설팅</h3><p>유명 인사의 집과 상징적인 공간의 가구 컨설팅을 진행해 왔습니다. 가구와 함께 조명, 소품까지 한 번에 정합니다.</p></li>
+      <li><h3>공간 제안</h3><p>컨설팅 제안에 입점 브랜드를 하이엔드 브랜드와 함께 넣습니다. 제안 여부는 공간과 일정에 따라 달라집니다.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="dark" id="next">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">다음</span>
+      <h2 class="h2">혼자 해외로 나가기는 어렵습니다.<br>보블릭이 함께 나갑니다</h2>
+      <p class="sub">K-콘텐츠가 먼저 나갔고, K-뷰티가 뒤를 이었습니다. 보블릭은 다음 차례가 <span style="white-space:nowrap">K-리빙</span>이라고 봅니다.</p>
+    </div>
+    <div class="nums">
+      <div><b>140.8억</b><span>K-콘텐츠 · 2024년 수출액 (달러)</span></div>
+      <div><b>102억</b><span>K-뷰티 · 2024년 화장품 수출액 (달러)</span></div>
+      <div><b>2027</b><span>하반기, 보블릭 해외 판매 계획</span></div>
+    </div>
+    <p class="src">자료: 문화체육관광부 콘텐츠산업조사, 식품의약품안전처 화장품 수출 통계. 리빙 수출액은 아닙니다.</p>
+    <ol class="vis">
+      <li><b>경험을 딛고 다음으로 갑니다</b>유럽 브랜드를 10년 가까이 다뤘고, 수입과 수출을 계속 해 왔습니다. 이 사업 전에는 작은 제품을 동남아 시장에 팔아 봤습니다. 그 경험으로 다음 단계를 준비합니다.</li>
+      <li><b>가벼운 것부터 보냅니다</b>먼저 한국에서 프리미엄 가구와 함께 소개하고, 보내기 쉬운 작은 리빙부터 해외로 보냅니다.</li>
+      <li><b>하나씩 늘립니다</b>브랜드와 나라를 하나씩 늘려 가는 것이 목표입니다.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">자주 묻는 질문</span>
+      <h2 class="h2">브랜드가 자주<br>묻는 다섯 가지</h2>
+    </div>
+    <dl class="faq">
+      <div><dt>입점하는 데 비용이 드나요?</dt><dd>입점비는 없습니다. 공급가만 함께 정하면 됩니다.</dd></div>
+      <div><dt>무엇을 준비해야 하나요?</dt><dd>사진과 자료를 보내 주시거나 홈페이지나 인스타그램 주소만 알려 주셔도 됩니다. 브랜드 페이지는 보블릭이 열고, 상세 페이지는 갖고 계신 것을 토대로 보블릭이 더 다듬습니다. 상품 등록과 진열도 보블릭이 해 둡니다.</dd></div>
+      <div><dt>주문이 들어오면 무엇을 하나요?</dt><dd>고객에게 바로 배송해 주시면 됩니다. 포털에 송장 번호만 넣으면 끝납니다. 재고를 미리 보내실 필요는 없습니다.</dd></div>
+      <div><dt>정산은 언제, 얼마를 받나요?</dt><dd>한 달에 한 번, 팔린 만큼 받습니다. 회원 혜택이나 프로모션으로 결제 금액이 달라져도 그 비용은 보블릭이 내고, 정산은 미리 정한 공급가 그대로입니다.</dd></div>
+      <div><dt>온라인 스토어에서만 소개되나요?</dt><dd>아니요. 한남동 쇼룸 상담과 가구 컨설팅 제안에도 함께 넣습니다. 제안 여부는 공간과 일정에 따라 달라집니다.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="contact" class="gray">
+  <div class="wrap ask">
+    <div class="head">
+      <span class="eyebrow">입점 문의</span>
+      <h2 class="h2">브랜드를<br>알려 주세요</h2>
+      <p class="sub">브랜드 이름과 홈페이지나 인스타그램 주소면 충분합니다. 적어 주신 내용으로 메일이 열립니다.</p>
+      <p class="direct">직접 보내실 때는<a href="mailto:b2b@vorblick.co.kr">b2b@vorblick.co.kr</a></p>
+    </div>
+    <form id="ask" onsubmit="return false">
+      <div><label for="f-brand">브랜드 이름</label><input id="f-brand" type="text" autocomplete="organization" placeholder="예: 스튜디오 ○○"></div>
+      <div><label for="f-site">홈페이지 주소</label><input id="f-site" type="text" inputmode="url" autocomplete="url" placeholder="https://"></div>
+      <div><label for="f-ig">인스타그램 주소</label><input id="f-ig" type="text" inputmode="url" placeholder="@ 또는 https://instagram.com/"></div>
+      <div><label for="f-name">담당자 이름 <i>선택</i></label><input id="f-name" type="text" autocomplete="name"></div>
+      <div><label for="f-memo">하고 싶은 말 <i>선택</i></label><textarea id="f-memo" placeholder="대표 상품, 궁금한 점"></textarea></div>
+      <a class="btn" id="f-send" href="mailto:b2b@vorblick.co.kr">메일 열기</a>
+      <p class="hint">누르면 쓰시는 메일 앱에 내용이 채워집니다. 여기에는 저장되지 않습니다.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><img src="img/logo-ink.png" alt="vblk"><span>아름다운 것이 가장 유용합니다 · 서울 용산구 독서당로29길 6 · b2b@vorblick.co.kr</span></div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var won=function(n){return Math.round(n).toLocaleString('ko-KR')+'원'};
+  var cs=$('case');
+  cs.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    [].forEach.call(cs.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    var v=parseFloat(b.dataset.v);
+    $('o-pay').textContent=won(v);
+    $('b-pay').style.width=(v/10000)+'%';
+  });
+
+  var ids=['f-brand','f-site','f-ig','f-name','f-memo'];
+  function mail(){
+    var v=ids.map(function(i){return $(i).value.trim()});
+    var subject='보블릭 입점 문의'+(v[0]?' · '+v[0]:'');
+    var body=['브랜드 이름: '+v[0],'홈페이지: '+v[1],'인스타그램: '+v[2],'담당자: '+v[3],'',v[4]].join('\n');
+    $('f-send').href='mailto:b2b@vorblick.co.kr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  }
+  ids.forEach(function(i){$(i).addEventListener('input',mail)});
+  mail();
+})();
+</script>
+</body>
+</html>
