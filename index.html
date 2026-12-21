@@ -141,6 +141,23 @@ section{padding:var(--sec) 0}
 .ex li:last-child{border-bottom:1px solid var(--line)}
 .ex li i{font-style:normal;font-size:13px;color:var(--t3);margin-left:6px}
 .ex li b{color:var(--t1);font-weight:700;white-space:nowrap}
+.sendbox{margin-top:12px;background:#fff;border-radius:var(--r);padding:clamp(28px,3.6vw,48px)}
+.sendbox form{display:grid;gap:18px;background:none;padding:0;border-radius:0}
+.sendbox input,.sendbox textarea{background:var(--bg2)}
+.sendbox .direct{font-size:15px;color:var(--t3)}
+.sendbox .direct a{margin-left:8px;white-space:nowrap;font-weight:700;color:var(--t1)}
+.sendbox .row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sendbox textarea{min-height:140px}
+.sendbox .btn{width:100%;margin-top:4px;font-size:17px;padding:20px 24px;border:0;cursor:pointer;font-family:inherit}
+.sendbox .btn:disabled{opacity:.6;cursor:default}
+.sendbox .hint{text-align:center}
+.sendbox .hint.err{color:#b3261e}
+.sendbox .direct{margin-top:22px;text-align:center}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.done{text-align:center;padding:24px 0}
+.done h3{font-size:clamp(24px,2.6vw,32px);font-weight:700;color:var(--t1)}
+.done p{margin-top:10px;font-size:16px}
+@media (max-width:860px){.sendbox .row2{grid-template-columns:1fr}}
 /* 다음 단계 */
 .for{display:inline-block;font-size:15px;font-weight:600;color:var(--t1);background:var(--bg3);border-radius:999px;padding:9px 16px;margin-bottom:22px}
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
@@ -230,7 +247,8 @@ section{padding:var(--sec) 0}
 .two .screen{margin-top:28px;flex:1;display:flex;flex-direction:column}
 .two .shop{flex:1}
 .shop{display:grid;grid-template-columns:1fr 1fr;min-height:260px}
-.shop .ph{background:linear-gradient(135deg,#EDE8E0,#DDD6CA);display:flex;align-items:flex-end;padding:14px}
+.shop .ph{background:#EDE8E0;position:relative;overflow:hidden}
+.shop .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:9% 50%}
 .shop .ph span{font-size:12px;font-weight:600;color:#8d8578}
 .shop .info{padding:24px;display:flex;flex-direction:column;gap:6px}
 .shop small{font-size:13px;color:var(--t3)}
@@ -333,7 +351,7 @@ footer img{width:56px;opacity:.45}
       <li><a href="#pay">정산</a></li>
       <li><a href="#tools">스토어·포털</a></li>
       <li><a href="#space">쇼룸·컨설팅</a></li>
-      <li><a class="btn sm" href="#contact">미팅 잡기</a></li>
+      <li><a class="btn sm" href="#contact">입점 문의</a></li>
     </ul>
   </div>
 </nav>
@@ -344,7 +362,7 @@ footer img{width:56px;opacity:.45}
     <h1 class="h1">하이엔드 가구를 고르던 고객이<br>당신의 브랜드를 만납니다</h1>
     <p>보블릭은 Herman Miller, Cassina, USM, Knoll 같은 하이엔드 수입 가구를 유통해 온 리빙 레이블입니다. 보블릭 스토어에 브랜드 페이지를 열어 드리고, 브랜드가 가진 상세 페이지를 토대로 보블릭이 더 다듬습니다. 상품 등록과 진열, 콘텐츠, 광고, 구매 상담도 보블릭이 맡습니다. 한남동 쇼룸과 가구 컨설팅에서도 브랜드를 함께 제안합니다.</p>
     <div class="go">
-      <a class="btn" href="#contact">미팅 일정 잡기</a>
+      <a class="btn" href="#contact">입점 문의하기</a>
       <a class="btn soft" href="#pay">정산 방식 보기</a>
     </div>
     <figure><img src="img/h-e1027.jpg" alt="아일린 그레이의 집 E-1027 거실. 흰 비벤덤 의자와 둥근 러그, 긴 의자가 놓여 있다"></figure>
@@ -485,13 +503,13 @@ footer img{width:56px;opacity:.45}
         <span class="tag">보블릭 스토어 · 고객이 보는 곳</span>
         <h3>상품이 놓이고<br>팔리는 곳입니다</h3>
         <p>vorblick.co.kr. 입점 브랜드의 상품이 하이엔드 가구와 같은 스토어에 올라갑니다. 이 화면은 보블릭이 만들고 운영합니다.</p>
-        <div class="screen" role="img" aria-label="보블릭 스토어 상품 화면 예시. 상품 사진 자리와 이름, 가격, 구매 버튼, 상담 버튼이 보입니다">
+        <div class="screen" role="img" aria-label="보블릭 스토어 상품 화면 예시. 상품 사진과 이름, 가격, 구매 버튼, 상담 버튼이 보입니다">
           <div class="top"><img src="img/logo-ink.png" alt=""><span>스토어</span></div>
           <div class="shop">
-            <div class="ph"><span>상품 사진</span></div>
+            <div class="ph"><img src="img/p-chair.jpg" alt=""></div>
             <div class="info">
               <small>입점 브랜드</small>
-              <b>오크 사이드 테이블</b>
+              <b>우드 라운지 체어</b>
               <em>320,000원</em>
               <span class="buy">구매하기</span>
               <span class="chat">구매 상담</span>
@@ -511,7 +529,7 @@ footer img{width:56px;opacity:.45}
             <div><span>배송 중</span><b>5건</b></div>
           </div>
           <ul class="orders">
-            <li><b>오크 사이드 테이블</b><small>오늘 주문 · 1개</small><span class="st do">송장 입력</span></li>
+            <li><b>우드 라운지 체어</b><small>오늘 주문 · 1개</small><span class="st do">송장 입력</span></li>
             <li><b>린넨 쿠션 커버 2개 세트</b><small>오늘 주문 · 1개</small><span class="st do">송장 입력</span></li>
             <li><b>세라믹 테이블 램프</b><small>어제 발송 · 1개</small><span class="st">배송 중</span></li>
           </ul>
@@ -582,52 +600,37 @@ footer img{width:56px;opacity:.45}
 <section id="contact" class="gray">
   <div class="wrap">
     <div class="head">
-      <span class="eyebrow">다음 단계</span>
-      <h2 class="h2">다음은 이렇게<br>진행됩니다</h2>
-      <p class="sub">DM이나 메일로 브랜드를 소개해 주셨다면, 이제 미팅 일정만 잡으면 됩니다.</p>
+      <span class="eyebrow">입점 문의</span>
+      <h2 class="h2">브랜드를<br>알려 주세요</h2>
+      <p class="sub">아래에 적어 보내 주시면 보블릭 입점 담당 메일로 바로 들어갑니다. 확인하고 미팅 일정을 잡아 연락드립니다.</p>
     </div>
     <ol class="flow">
-      <li><b>1</b><h3>소개 확인</h3><p>DM이나 메일로 소개해 주셨다면 이 단계는 끝났습니다.</p></li>
+      <li><b>1</b><h3>소개 보내기</h3><p>홈페이지, 인스타그램, 간단한 소개만 보내 주세요.</p></li>
       <li><b>2</b><h3>미팅 30분</h3><p>한남동 쇼룸 또는 화상 가운데 편한 쪽으로 만납니다.</p></li>
       <li><b>3</b><h3>조건 정하기</h3><p>공급가와 판매가 규정을 함께 정합니다.</p></li>
-      <li><b>4</b><h3>등록과 공개</h3><p>자료를 받으면 등록과 진열은 보블릭이 합니다. 보통 2~3주 안에 공개합니다.</p></li>
+      <li><b>4</b><h3>등록과 공개</h3><p>자료를 받으면 등록과 진열은 보블릭이 합니다.</p></li>
     </ol>
-    <div class="meet">
-      <div class="cta">
-        <h3>미팅 일정을<br>잡아 주세요</h3>
-        <p>편한 시간 두세 개와 미팅 방식을 적어 보내 주시면, 확인하고 바로 답드립니다.</p>
-        <a class="btn white" id="m-send" href="mailto:b2b@vorblick.co.kr">미팅 일정 잡기</a>
-        <span class="hint">누르면 쓰시는 메일 앱에 양식이 채워집니다.</span>
-      </div>
-      <div class="prep">
-        <span class="exk">미팅 전에 알려 주시면 좋은 것</span>
-        <ul>
-          <li>대표 상품 3~5개와 정가</li>
-          <li>온라인 최대 할인율 등 가격 규정</li>
-          <li>희망 공급가 (일괄 또는 상품별)</li>
-          <li>발송 방식과 출고까지 걸리는 날</li>
-        </ul>
-        <p>미리 알려 주시면 미팅 30분을 조건 이야기에 바로 쓸 수 있습니다.</p>
-      </div>
-    </div>
-    <details class="first">
-      <summary>처음 연락하시나요? 브랜드를 알려 주세요</summary>
-      <div class="ask">
-        <div class="head">
-          <p class="sub">브랜드 이름과 홈페이지나 인스타그램 주소면 충분합니다. 적어 주신 내용으로 메일이 열립니다.</p>
-          <p class="direct">직접 보내실 때는<a href="mailto:b2b@vorblick.co.kr">b2b@vorblick.co.kr</a></p>
+    <div class="sendbox">
+      <form id="ask" novalidate>
+        <div class="row2">
+          <div><label for="f-brand">브랜드 이름</label><input id="f-brand" name="brand" type="text" autocomplete="organization" placeholder="예: 스튜디오 ○○" required></div>
+          <div><label for="f-contact">답장 받을 메일 또는 연락처</label><input id="f-contact" name="contact" type="text" autocomplete="email" placeholder="name@brand.com" required></div>
         </div>
-        <form id="ask" onsubmit="return false">
-          <div><label for="f-brand">브랜드 이름</label><input id="f-brand" type="text" autocomplete="organization" placeholder="예: 스튜디오 ○○"></div>
-          <div><label for="f-site">홈페이지 주소</label><input id="f-site" type="text" inputmode="url" autocomplete="url" placeholder="https://"></div>
-          <div><label for="f-ig">인스타그램 주소</label><input id="f-ig" type="text" inputmode="url" placeholder="@ 또는 https://instagram.com/"></div>
-          <div><label for="f-name">담당자 이름 <i>선택</i></label><input id="f-name" type="text" autocomplete="name"></div>
-          <div><label for="f-memo">하고 싶은 말 <i>선택</i></label><textarea id="f-memo" placeholder="대표 상품, 궁금한 점"></textarea></div>
-          <a class="btn" id="f-send" href="mailto:b2b@vorblick.co.kr">메일 열기</a>
-          <p class="hint">누르면 쓰시는 메일 앱에 내용이 채워집니다. 여기에는 저장되지 않습니다.</p>
-        </form>
+        <div class="row2">
+          <div><label for="f-site">홈페이지 주소</label><input id="f-site" name="site" type="text" inputmode="url" autocomplete="url" placeholder="https://"></div>
+          <div><label for="f-ig">인스타그램 주소</label><input id="f-ig" name="instagram" type="text" inputmode="url" placeholder="@ 또는 https://instagram.com/"></div>
+        </div>
+        <div><label for="f-memo">간단한 소개</label><textarea id="f-memo" name="intro" placeholder="어떤 브랜드인지, 대표 상품, 하고 싶은 말" required></textarea></div>
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn" id="f-send" type="submit">보내기</button>
+        <p class="hint" id="f-msg" role="status">홈페이지나 인스타그램 중 하나는 꼭 적어 주세요.</p>
+      </form>
+      <div class="done" id="f-done" hidden>
+        <h3>잘 받았습니다</h3>
+        <p>확인하고 적어 주신 연락처로 미팅 일정을 여쭙겠습니다. 급하신 일은 <a href="mailto:b2b@vorblick.co.kr">b2b@vorblick.co.kr</a>로 보내 주세요.</p>
       </div>
-    </details>
+      <p class="direct">메일로 직접 보내실 때는<a href="mailto:b2b@vorblick.co.kr">b2b@vorblick.co.kr</a></p>
+    </div>
   </div>
 </section>
 
@@ -651,24 +654,39 @@ footer img{width:56px;opacity:.45}
   var brand='';
   try{brand=(new URLSearchParams(location.search).get('b')||'').trim().slice(0,40)}catch(e){}
   if(brand){var f=$('for');f.textContent=brand+'님을 위한 입점 안내';f.hidden=false;$('f-brand').value=brand}
-  function meet(){
-    var n=brand||$('f-brand').value.trim();
-    var subject='보블릭 입점 미팅'+(n?' · '+n:'');
-    var body=['브랜드 이름: '+n,'미팅 방식: 한남동 쇼룸 / 화상 (하나만 남겨 주세요)','가능한 시간 (두세 개):','- ','- ','- ','대표 상품 링크: ','','(선택) 정가와 온라인 할인 규정, 희망 공급가, 발송 방식:',''].join('\n');
-    $('m-send').href='mailto:b2b@vorblick.co.kr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
-  }
-  $('f-brand').addEventListener('input',meet);
-  meet();
 
-  var ids=['f-brand','f-site','f-ig','f-name','f-memo'];
-  function mail(){
-    var v=ids.map(function(i){return $(i).value.trim()});
-    var subject='보블릭 입점 문의'+(v[0]?' · '+v[0]:'');
-    var body=['브랜드 이름: '+v[0],'홈페이지: '+v[1],'인스타그램: '+v[2],'담당자: '+v[3],'',v[4]].join('\n');
-    $('f-send').href='mailto:b2b@vorblick.co.kr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  var form=$('ask'), msg=$('f-msg'), btn=$('f-send');
+  function val(i){return $(i).value.trim()}
+  function mailto(d){
+    var body=['브랜드 이름: '+d.brand,'연락처: '+d.contact,'홈페이지: '+d.site,'인스타그램: '+d.instagram,'',d.intro].join('\n');
+    location.href='mailto:b2b@vorblick.co.kr?subject='+encodeURIComponent('보블릭 입점 문의 · '+d.brand)+'&body='+encodeURIComponent(body);
   }
-  ids.forEach(function(i){$(i).addEventListener('input',mail)});
-  mail();
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d={brand:val('f-brand'),contact:val('f-contact'),site:val('f-site'),instagram:val('f-ig'),intro:val('f-memo')};
+    if(!d.brand||!d.contact||!d.intro||(!d.site&&!d.instagram)){
+      msg.textContent='브랜드 이름, 연락처, 간단한 소개와 홈페이지나 인스타그램 중 하나를 적어 주세요.';msg.className='hint err';return;
+    }
+    if(form._honey.value) return;
+    btn.disabled=true; btn.textContent='보내는 중…';
+    fetch('https://formsubmit.co/ajax/b2b@vorblick.co.kr',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({
+        _subject:'보블릭 입점 문의 · '+d.brand,
+        _template:'table',_captcha:'false',
+        '브랜드 이름':d.brand,'연락처':d.contact,'홈페이지':d.site||'-','인스타그램':d.instagram||'-','소개':d.intro,
+        '들어온 곳':location.href
+      })})
+    .then(function(r){return r.json()})
+    .then(function(j){
+      if(j&&(j.success===true||j.success==='true')){form.hidden=true;$('f-done').hidden=false;}
+      else throw new Error('fail');
+    })
+    .catch(function(){
+      btn.disabled=false; btn.textContent='보내기';
+      msg.textContent='자동 전송이 되지 않아 메일 앱으로 열어 드렸습니다. 그대로 보내 주시면 됩니다.';msg.className='hint err';
+      mailto(d);
+    });
+  });
 })();
 </script>
 </body>
