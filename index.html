@@ -653,7 +653,7 @@ footer img{width:56px;opacity:.45}
   try{brand=(new URLSearchParams(location.search).get('b')||'').trim().slice(0,40)}catch(e){}
   if(brand){var f=$('for');f.textContent=brand+'님을 위한 입점 안내';f.hidden=false;$('f-brand').value=brand}
 
-  var APPS_URL=''; // 구글 Apps Script 웹앱 주소(…/exec)를 넣으면 시트 저장 + b2b@ 메일로 바뀜
+  var APPS_URL='https://script.google.com/macros/s/AKfycbzJ1gLB0-AKCBzAvtxk0DaiaWF6OyAQD6UgXnXNiloWPpmOjAFItrMC3wiiDAZch0hO/exec'; // 구글 Apps Script 웹앱: 시트 저장 + b2b@ 메일
   var form=$('ask'), msg=$('f-msg'), btn=$('f-send');
   function val(i){return $(i).value.trim()}
   function mailto(d){
