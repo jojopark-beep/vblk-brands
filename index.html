@@ -158,6 +158,13 @@ section{padding:var(--sec) 0}
 .done h3{font-size:clamp(24px,2.6vw,32px);font-weight:700;color:var(--t1)}
 .done p{margin-top:10px;font-size:16px}
 @media (max-width:860px){.sendbox .row2{grid-template-columns:1fr}}
+.after{margin-top:56px}
+.after h3{font-size:clamp(20px,2.2vw,26px);font-weight:700;color:var(--t1);letter-spacing:-.015em;line-height:1.4}
+.after ul{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.after li{border-top:2px solid var(--ink);padding-top:16px}
+.after b{display:block;font-size:17px;font-weight:700;color:var(--t1)}
+.after span{display:block;margin-top:6px;font-size:15px;line-height:1.55}
+@media (max-width:860px){.after{margin-top:44px}.after ul{grid-template-columns:1fr;gap:20px}}
 /* 다음 단계 */
 .for{display:inline-block;font-size:15px;font-weight:600;color:var(--t1);background:var(--bg3);border-radius:999px;padding:9px 16px;margin-bottom:22px}
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
@@ -628,6 +635,14 @@ footer img{width:56px;opacity:.45}
         <p>확인하고 적어 주신 연락처로 미팅 일정을 여쭙겠습니다. 급하신 일은 <a href="mailto:b2b@vorblick.co.kr">b2b@vorblick.co.kr</a>로 보내 주세요.</p>
       </div>
       <p class="direct">메일로 직접 보내실 때는<a href="mailto:b2b@vorblick.co.kr">b2b@vorblick.co.kr</a></p>
+    </div>
+    <div class="after">
+      <h3>문의를 주시면 다음 내용을 자세히 나눕니다</h3>
+      <ul>
+        <li><b>입점 계약 과정</b><span>공급가와 판매가 규정, 정산, 계약까지의 순서</span></li>
+        <li><b>브랜드 포털</b><span>주문 확인, 송장 입력, 정산 확인을 하는 관리자 화면</span></li>
+        <li><b>상품 등록 준비</b><span>보내 주실 자료와 등록, 진열이 진행되는 방식</span></li>
+      </ul>
     </div>
   </div>
 </section>
